@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Oficial • E-books Financeiros</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .heading { font-family: 'Space Grotesk', sans-serif; }
+        .hero-bg { background: linear-gradient(135deg, #0a3d2a 0%, #112f22 100%); }
+        .card-hover { transition: all 0.4s ease; }
+        .card-hover:hover { transform: translateY(-12px); box-shadow: 0 30px 60px -15px rgb(16 185 129); }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white">
+
+    <!-- NAVBAR -->
+    <nav class="bg-black/90 backdrop-blur-lg border-b border-white/10 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <h1 class="text-3xl font-bold heading tracking-tighter text-emerald-400">Financeira</h1>
+            <a href="#loja" class="bg-emerald-400 hover:bg-emerald-300 text-zinc-950 px-8 py-3.5 rounded-3xl font-semibold flex items-center gap-2">
+                <i class="fa-solid fa-shopping-bag"></i> VER TODOS OS E-BOOKS
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg py-28 px-6 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="heading text-6xl lg:text-7xl font-bold leading-none tracking-tighter mb-6">
+                E-books que transformam sua vida financeira
+            </h1>
+            <p class="text-2xl text-emerald-100 mb-10">Práticos, atualizados e com resultados reais. +2.847 leitores já mudaram de vida.</p>
+            <a href="#loja" class="inline-flex bg-emerald-400 text-zinc-950 font-bold text-2xl px-14 py-7 rounded-3xl hover:scale-105 transition-all">
+                COMPRAR AGORA
+            </a>
+        </div>
+    </section>
+
+    <!-- LOJA - 4 E-BOOKS -->
+    <section id="loja" class="max-w-7xl mx-auto px-6 py-20">
+        <h2 class="heading text-5xl font-bold text-center mb-16">Nossa Loja de E-books</h2>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- E-book 1 - Principal -->
+            <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                <img src="https://picsum.photos/id/1015/800/1100" alt="Como Melhorar Sua Vida Financeira" class="w-full h-80 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-2">Como Melhorar Sua Vida Financeira</h3>
+                    <p class="text-emerald-400 text-xl font-bold mb-4">R$ 19,90</p>
+                    <p class="text-zinc-400 text-sm mb-6">Saia das dívidas, crie reserva e faça o dinheiro trabalhar por você em 30 dias.</p>
+                    <button onclick="buyNow(1)" class="w-full bg-emerald-400 hover:bg-white text-zinc-950 py-5 rounded-3xl font-bold">COMPRAR AGORA</button>
+                </div>
+            </div>
+
+            <!-- E-book 2 -->
+            <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                <img src="https://picsum.photos/id/201/800/1100" alt="Como Ganhar Renda Extra" class="w-full h-80 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-2">Como Ganhar Renda Extra em 2026</h3>
+                    <p class="text-emerald-400 text-xl font-bold mb-4">R$ 27,90</p>
+                    <p class="text-zinc-400 text-sm mb-6">Métodos reais para ganhar até R$ 2.000/mês trabalhando de casa.</p>
+                    <button onclick="buyNow(2)" class="w-full bg-emerald-400 hover:bg-white text-zinc-950 py-5 rounded-3xl font-bold">COMPRAR AGORA</button>
+                </div>
+            </div>
+
+            <!-- E-book 3 -->
+            <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                <img src="https://picsum.photos/id/29/800/1100" alt="Investimentos para Iniciantes" class="w-full h-80 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-2">Investimentos para Iniciantes no Brasil</h3>
+                    <p class="text-emerald-400 text-xl font-bold mb-4">R$ 24,90</p>
+                    <p class="text-zinc-400 text-sm mb-6">Tesouro Selic, IPCA+, ações e fundos. Comece com pouco e veja crescer.</p>
+                    <button onclick="buyNow(3)" class="w-full bg-emerald-400 hover:bg-white text-zinc-950 py-5 rounded-3xl font-bold">COMPRAR AGORA</button>
+                </div>
+            </div>
+
+            <!-- E-book 4 -->
+            <div class="bg-zinc-900 rounded-3xl overflow-hidden card-hover">
+                <img src="https://picsum.photos/id/870/800/1100" alt="Orçamento Inteligente" class="w-full h-80 object-cover">
+                <div class="p-6">
+                    <h3 class="text-2xl font-semibold mb-2">Orçamento Inteligente 50/30/20</h3>
+                    <p class="text-emerald-400 text-xl font-bold mb-4">R$ 17,90</p>
+                    <p class="text-zinc-400 text-sm mb-6">Planeje suas finanças de forma simples e nunca mais passe aperto.</p>
+                    <button onclick="buyNow(4)" class="w-full bg-emerald-400 hover:bg-white text-zinc-950 py-5 rounded-3xl font-bold">COMPRAR AGORA</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="bg-zinc-900 py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl heading font-bold text-center mb-12">Resultados reais dos leitores</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-black p-8 rounded-3xl">"Já quitei R$ 4.200 em dívidas e montei minha reserva!"</div>
+                <div class="bg-black p-8 rounded-3xl">"Ganhei R$ 1.800 extra no primeiro mês com as dicas."</div>
+                <div class="bg-black p-8 rounded-3xl">"Investi pela primeira vez e já estou vendo o dinheiro render."</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-12 text-center text-zinc-400 text-sm">
+        © 2026 Loja Oficial de E-books • Pagamento seguro via Kiwify • Garantia de 30 dias
+    </footer>
+
+    <script>
+        function buyNow(id) {
+            const links = {
+                1: "https://pay.kiwify.com.br/K6Fan9Q",   // ← Troque pelo link real do e-book 1
+                2: "https://SEU-LINK-KIWIFY-EBOOK2-AQUI",
+                3: "https://SEU-LINK-KIWIFY-EBOOK3-AQUI",
+                4: "https://SEU-LINK-KIWIFY-EBOOK4-AQUI"
+            };
+            window.location.href = links[id];
+        }
+    </script>
+</body>
+</html>
